@@ -1,0 +1,14 @@
+/Users/apple/RiderProjects/Hw11/Hw11/bin/Debug/net10.0/Hw11
+/Users/apple/RiderProjects/Hw11/Hw11/bin/Debug/net10.0/Hw11.deps.json
+/Users/apple/RiderProjects/Hw11/Hw11/bin/Debug/net10.0/Hw11.runtimeconfig.json
+/Users/apple/RiderProjects/Hw11/Hw11/bin/Debug/net10.0/Hw11.dll
+/Users/apple/RiderProjects/Hw11/Hw11/bin/Debug/net10.0/Hw11.pdb
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.AssemblyInfoInputs.cache
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.AssemblyInfo.cs
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.csproj.CoreCompileInputs.cache
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.dll
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/refint/Hw11.dll
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.pdb
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/Hw11.genruntimeconfig.cache
+/Users/apple/RiderProjects/Hw11/Hw11/obj/Debug/net10.0/ref/Hw11.dll
